@@ -1,1 +1,1 @@
-Welcome to the GardeningFriendWeb wiki!
+Aquí podrás encontrar mas información respecto al avance del proyecto
