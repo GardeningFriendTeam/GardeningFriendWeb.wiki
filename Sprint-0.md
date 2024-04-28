@@ -22,7 +22,7 @@ En el día de la fecha se organizó la primera reunión grupal de Gradening medi
 El equipo se reúne para debatir sobre las historias de usuario y sus tareas. Se crea el Milestone en Github. Se organiza el documento IEEE. Y dividimos las diferentes tareas del proyecto. 
 
 - **27/04/2024:** 
-El equipo se reúne para ultimar detalles sobre el proyecto.
+El equipo se reúne para ultimar detalles del proyecto.
 
 ## Retrospectiva
 
@@ -39,3 +39,7 @@ El equipo se reúne para ultimar detalles sobre el proyecto.
 - Documentó el proyecto mediante el estándar IEEE 830 para el cliente, incluyendo más requerimientos.
 - Utilizó un estilo kanban para gestionar el Product Backlog, ToDo, In Process y Finished.
 - Esquematizó el proyecto web con un Mapa de Sitio.
+
+## Horarios de disponibilidad:
+
+[Horarios](https://www.when2meet.com/?24800919-xccuF) de disponibilidad del equipo.
