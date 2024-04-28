@@ -1,13 +1,16 @@
-## Integrantes del equipo y asignación de rol Scrum Master:
+Fecha de cierre: 28/04/2024
 
-- Braian Maximiliano Oviedo [(BraianOviedo)](https://github.com/BraianOviedo) (****Scrum Master****)
-- Maximiliano Nicolás Nastrai [(maxtheprogrammer98)](https://github.com/maxtheprogrammer98)
-- Angelica Soledad Quiroz [(SoledadQuiroz)](https://github.com/SoledadQuiroz)
-- Cristian Valles [(Valles1710)](https://github.com/valles1710)
-- Mariquena Allosa [(mariquenaallosa)](https://github.com/mariquenaallosa)
-- Tamara Sorsaburu [(TamiSorsaburu)](https://github.com/TamiSorsaburu)
-- Evana Daniela Sabatella [(EvanaSabatella1989)](https://github.com/EvanaSabatella1989)
-- Margarita Bravo [(Margarita-Bravo)](https://github.com/Margarita-Bravo)
+## Equipo Scrum:
+
+- **Scrum Master:** Braian Maximiliano Oviedo [(BraianOviedo)](https://github.com/BraianOviedo)
+- **Developer Team:**
+  - Maximiliano Nicolás Nastrai [(maxtheprogrammer98)](https://github.com/maxtheprogrammer98)
+  - Angelica Soledad Quiroz [(SoledadQuiroz)](https://github.com/SoledadQuiroz)
+  - Cristian Valles [(Valles1710)](https://github.com/valles1710)
+  - Mariquena Allosa [(mariquenaallosa)](https://github.com/mariquenaallosa)
+  - Tamara Sorsaburu [(TamiSorsaburu)](https://github.com/TamiSorsaburu)
+  - Evana Daniela Sabatella [(EvanaSabatella1989)](https://github.com/EvanaSabatella1989)
+  - Margarita Bravo [(Margarita-Bravo)](https://github.com/Margarita-Bravo)
 
 
 ## Registro de reuniones
@@ -24,3 +27,15 @@ El equipo se reúne para ultimar detalles sobre el proyecto.
 ## Retrospectiva
 
 [Aquí](https://ideaboardz.com/for/Sprint%200/5267042) podrán encontrar la retrospectiva del Sprint 0
+
+## Rúbricas de Valoración Sprint 0:
+- Logro de conectarse al repositorio GitHub de la Organización.
+- Agregó Issues como Historias de Usuarios.
+- Agregó Milestone por Sprints con fechas de inicio y final.
+- Realizó Commit/historial Wiki/carga de issues para mantener un registro de participación.
+- Creó Wiki con registro de ceremonias por SPRINT y novedades del equipo.
+- Respetó la nomenclatura de las issues sugeridas.
+- Asignó y distribuyó issues a cada miembro del equipo.
+- Documentó el proyecto mediante el estándar IEEE 830 para el cliente, incluyendo más requerimientos.
+- Utilizó un estilo kanban para gestionar el Product Backlog, ToDo, In Process y Finished.
+- Esquematizó el proyecto web con un Mapa de Sitio.
