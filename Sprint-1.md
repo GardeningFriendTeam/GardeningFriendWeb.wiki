@@ -14,6 +14,8 @@ Fecha de cierre: 15/05/2024
 
 
 ## Registro de reuniones
+**10/05/2024**
+- El equipo se reunió para ver el estado del proyecto y dividir las tareas pendientes.
 
 ## Retrospectiva
 
