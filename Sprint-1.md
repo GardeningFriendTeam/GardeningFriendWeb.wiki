@@ -18,6 +18,7 @@ Fecha de cierre: 15/05/2024
 - El equipo se reunió para ver el estado del proyecto y dividir las tareas pendientes.
 
 ## Retrospectiva
+[Aquí](https://ideaboardz.com/for/Sprint%201/5281771) podrán encontrar la retrospectiva del sprint 1
 
 ## Rúbricas de Valoración Sprint 1:
 - Logra realizar confirmaciones en GitHub.
