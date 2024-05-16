@@ -17,6 +17,9 @@ Fecha de cierre: 15/05/2024
 **10/05/2024**
 - El equipo se reunió para ver el estado del proyecto y dividir las tareas pendientes.
 
+## Sugerencias
+[Aquí](https://www.notion.so/2f37469426724a60abe9cdadd84537c9?v=1edb580577f842f88ef82ee986463db0&pvs=4) podrán encontrar un mural con las sugerencias debatidas sobre el producto presentado en la misma “mejoras”, “ideas/próximos pasos” y otra “¿qué te gustó?”.
+
 ## Retrospectiva
 [Aquí](https://ideaboardz.com/for/Sprint%201/5281771) podrán encontrar la retrospectiva del sprint 1
 
