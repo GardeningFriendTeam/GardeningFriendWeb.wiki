@@ -24,6 +24,8 @@ Así mismo, se mantuvo comunicación continúa a través de Whatsapp, para soluc
 
 ## Retrospectiva
 
+[Aquí](https://ideaboardz.com/for/Sprint%202/5296830) podrán encontrar la retrospectiva del Sprint.
+
 ## Rúbricas de Valoración Sprint 2
 - Logra realizar confirmaciones en GitHub.
 - Logra realizar un MERGE a la rama principal del proyecto (MAIN en el code de GitHub)
