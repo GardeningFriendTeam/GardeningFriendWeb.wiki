@@ -15,6 +15,10 @@ Fecha de cierre: 03/06/2024
 
 ## Registro de reuniones
 
+Se realizó videollamadas a través de Meet para dividirnos las tareas que quedaban pendientes del Sprint anterior.
+
+Así mismo, se mantuvo comunicación continúa a través de Whatsapp, para solucionar errores que se iban presentando.
+
 ## Sugerencias
 [Aquí](https://www.notion.so/2f37469426724a60abe9cdadd84537c9?v=1edb580577f842f88ef82ee986463db0&pvs=4) podrán encontrar un mural con las sugerencias debatidas sobre el producto presentado en la misma “mejoras”, “ideas/próximos pasos” y otra “¿qué te gustó?”.
 
